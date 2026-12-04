@@ -1,0 +1,6 @@
+# This file records the segment order used by Manim.
+file 'file:/Users/pranjalkalekar/Documents/Pranjal_coding_projects/UMAP_Scatter/media/videos/umap_transition/480p15/partial_movie_files/UMAPWithLegend/08481e0cd511de77197e68eb327043bc69271cffc19c8830bdda3db8fcafd661.mp4'
+file 'file:/Users/pranjalkalekar/Documents/Pranjal_coding_projects/UMAP_Scatter/media/videos/umap_transition/480p15/partial_movie_files/UMAPWithLegend/be2ae17668dba145b8225f68487ed84694ee1cdb8398c8cc52142bf50389193e.mp4'
+file 'file:/Users/pranjalkalekar/Documents/Pranjal_coding_projects/UMAP_Scatter/media/videos/umap_transition/480p15/partial_movie_files/UMAPWithLegend/ffcd052a1fb78eae5c187c99b6abd21e9f93361edd6e1a4f912fe16368f0a567.mp4'
+file 'file:/Users/pranjalkalekar/Documents/Pranjal_coding_projects/UMAP_Scatter/media/videos/umap_transition/480p15/partial_movie_files/UMAPWithLegend/13e9a15eb121d3fd2e47a0d51024e5c6841c93307ad4629d3d849c79799dbc4c.mp4'
+file 'file:/Users/pranjalkalekar/Documents/Pranjal_coding_projects/UMAP_Scatter/media/videos/umap_transition/480p15/partial_movie_files/UMAPWithLegend/e7f96086453e7c2281253382b64e08d966bc4648614f0ef3244a514540dcb3bd.mp4'

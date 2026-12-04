@@ -1,0 +1,6 @@
+# This file records the segment order used by Manim.
+file 'file:/Users/pranjalkalekar/Documents/Pranjal_coding_projects/UMAP_Scatter/knittingpattern images/media/videos/knit_umap/480p15/partial_movie_files/KnittingPatternUMAP/51ddb1ed81df6ce491109beb3554d50f2ca3ee30ae3c5e26828beffa84748f6f.mp4'
+file 'file:/Users/pranjalkalekar/Documents/Pranjal_coding_projects/UMAP_Scatter/knittingpattern images/media/videos/knit_umap/480p15/partial_movie_files/KnittingPatternUMAP/4e41ef0c9e04bf228cc1d3cdd7258f7d55d8d3597cc8049da6295d2a4c66e8c3.mp4'
+file 'file:/Users/pranjalkalekar/Documents/Pranjal_coding_projects/UMAP_Scatter/knittingpattern images/media/videos/knit_umap/480p15/partial_movie_files/KnittingPatternUMAP/95db13fe8a5e4fd759215fe119a7b27533b4435be1f7fac2ce257f6e92c75515.mp4'
+file 'file:/Users/pranjalkalekar/Documents/Pranjal_coding_projects/UMAP_Scatter/knittingpattern images/media/videos/knit_umap/480p15/partial_movie_files/KnittingPatternUMAP/e7671c18eb338c3c84f28088a91a9eab2b76d7b767a96be6229ff248cfffbbf2.mp4'
+file 'file:/Users/pranjalkalekar/Documents/Pranjal_coding_projects/UMAP_Scatter/knittingpattern images/media/videos/knit_umap/480p15/partial_movie_files/KnittingPatternUMAP/2025401a881e0c5141dce5baf95756de6d5668cdd8cb3563d5ed730c5713dbd6.mp4'
